@@ -1,0 +1,57 @@
+
+
+.left-part{
+ display: inline-block;
+}
+
+
+.mini-left{
+  background-color: white;
+  width: 500px;
+  height: 470px;
+  display: inline-block;
+
+
+}
+
+
+.Send-Message{
+ background-color: #FFB400;
+ font-weight: bold;
+ font-size: 15px;
+ border: none;
+ padding: 10px 25px;
+ margin-left: 15px;
+ margin-top: 20px;
+}
+
+label{
+  color:#767676 ;
+  margin-left: 15px;
+  margin-top: 10px;
+  
+}
+input{
+  width: 450px;
+  height: 30px;
+  border: none;
+  background-color: #F0F0F6;
+  margin-left: 15px
+
+}
+
+ textarea{
+  border: none;
+  background-color: #F0F0F6;
+  margin-bottom: 10px;
+   width: 450px;
+  height: 150px;
+  resize: none;
+  margin-left: 15px;
+  margin-top: 10px;
+
+}
+
+
+
+

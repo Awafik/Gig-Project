@@ -1,0 +1,22 @@
+.Ultimite-container{
+  background-color: rgb(241, 232, 232);
+  width: 2000px;
+  margin-top: 200px;
+}
+
+.final-container{
+  width: 1300px;
+  height: 1000px;
+  width: 80%;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.Ojjomedia{
+ background-color: #FFFFFF;
+ width: 800px;
+ height: 40px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}

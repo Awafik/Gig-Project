@@ -1,0 +1,42 @@
+.right-part{
+
+    display: inline-block;
+    width: 35%;
+    vertical-align: top;
+    margin-left: 10px;
+}
+.box{
+  width:290px ;
+  height: 150px;
+  background-color: white;
+  margin-top: 10px;
+}
+
+.i-con{
+  width: 30px;
+  height: 30px;
+  background-color:  #FFB400;
+  display: flex;
+ border-radius: 50%;
+ justify-content: center;
+  align-items: center;
+  margin-left: 125px;
+  margin-bottom: 20px;
+}
+.mini-icon{
+  width: 15px;
+  height: 15px;
+
+  
+}
+
+.info span{
+  color:  #767676;
+  float: right;
+  margin-right: 10px;
+
+}
+.info p{
+  color:  #767676;
+  margin-left: 10px;
+}

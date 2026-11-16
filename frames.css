@@ -1,0 +1,7 @@
+
+.frames{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  width: 804px;
+  gap: 80px;
+}

@@ -1,0 +1,56 @@
+
+
+.home-page{
+width: 1000px;
+height: 467px;
+display: flex;
+align-items: center;
+margin-top: 200px;
+margin-left: 200px;
+justify-content: center;
+background-color: #F0EFF5;
+}
+
+.content{
+  display: flex;
+  flex-direction: column;
+
+}
+
+
+.first-p{
+  width: 623.71px;
+  height: 118px;
+ 
+  font-weight: bold;
+  font-size: 70px;
+
+}
+
+.second-p{
+width: 528.91px;
+height: 88px;
+color: #767676;
+font-size: 20px;
+
+
+}
+
+.man{
+  width: 300px;
+}
+
+.hire-me{
+  background-color: #FFB400;
+  font-weight: bold;
+  width: 120px;
+  height: 40px;
+  border-radius: 7px;
+  border: none;
+  display: inline-block;
+
+
+}
+
+
+
