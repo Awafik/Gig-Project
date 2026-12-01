@@ -9,7 +9,62 @@ margin-top: 200px;
 margin-left: 200px;
 justify-content: center;
 background-color: #F0EFF5;
+background-image: url(Picture/Background\ Image.png);
+
+ position: relative;
+ overflow: hidden;
 }
+
+
+.shape {
+    position: absolute;
+    height: auto;
+    object-fit: contain;
+}
+
+.shape1 {
+    top: 20px;
+    left: 200px;
+    width: 15px;
+}
+
+.shape2 {
+    top: 15px;
+    left: 450px;
+    width: 15px;
+}
+
+.shape3 {
+    top: 20px;
+    right: 40px;
+    width: 15px;
+}
+
+.shape4 {
+    top: 240px;
+    left: 100px;
+    width: 15px;
+}
+
+.shape5 {
+    bottom: 40px;
+    left: 200px;
+    width: 15px;
+}
+
+.shape6 {
+    bottom: 30px;
+    right: 500px;
+    top: 250px;
+    width: 15px;
+}
+
+.shape7 {
+    bottom: 10px;
+    right: 20px;
+    width: 15px;
+}
+
 
 .content{
   display: flex;
